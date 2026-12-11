@@ -7,7 +7,7 @@
 </div>
 
 ```console
-obiwan@obi1web3:~$ git clone [https://github.com/Obi1Web3/gno-gnome-tavern.git](https://github.com/Obi1Web3/gno-gnome-tavern.git)
+obiwan@obi1web3:~$ git clone https://github.com/Obi1Web3/gno-gnome-tavern.git
 Cloning into 'gno-gnome-tavern'...
 remote: Enumerating objects: done.
 Receiving objects: 100% (128/128), done.

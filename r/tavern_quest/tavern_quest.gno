@@ -5,7 +5,7 @@ import (
 "chain/banker"
 "chain/runtime"
 
-"gno.land/p/obi1web3/tavern_engine/v0"
+"gno.land/p/g1rdmc4w4z939hdlkudkewwsmw62trdn4r8ty6wt/tavern_engine/v0"
 )
 
 var engine *tavern_engine.Engine

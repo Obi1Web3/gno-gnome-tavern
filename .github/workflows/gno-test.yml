@@ -1,0 +1,28 @@
+name: Gno Tavern CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test-tavern:
+    name: Run GnoVM Tavern Engine & Realm Tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.25'
+
+      - name: Install gno CLI
+        run: |
+          git clone --depth 1 https://github.com/gnolang/gno.git /tmp/gno
+          cd /tmp/gno/gnovm && go install ./cmd/gno
+
+      - name: Run gno test on tavern_engine and tavern_quest
+        run: gno test -v ./p/tavern_engine ./r/tavern_quest
